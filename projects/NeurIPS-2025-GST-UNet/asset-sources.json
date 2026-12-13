@@ -1,0 +1,62 @@
+[
+  {
+    "file": "imgs/architecture.png",
+    "source": "GST-UNet paper, identical to official NeurIPS 2025 proceedings PDF",
+    "label": "Figure 2",
+    "page": 6,
+    "crop_points": [
+      108,
+      71,
+      504,
+      212
+    ],
+    "pixels_per_point": 5,
+    "width": 1980,
+    "height": 705
+  },
+  {
+    "file": "imgs/causal-feedback.png",
+    "source": "GST-UNet paper, identical to official NeurIPS 2025 proceedings PDF",
+    "label": "Figure 1",
+    "page": 3,
+    "crop_points": [
+      108,
+      71,
+      504,
+      178
+    ],
+    "pixels_per_point": 5,
+    "width": 1980,
+    "height": 535
+  },
+  {
+    "file": "imgs/wildfire-results.png",
+    "source": "GST-UNet paper, identical to official NeurIPS 2025 proceedings PDF",
+    "label": "Figure 3",
+    "page": 10,
+    "crop_points": [
+      108,
+      71,
+      504,
+      196
+    ],
+    "pixels_per_point": 5,
+    "width": 1980,
+    "height": 625
+  },
+  {
+    "file": "imgs/synthetic-data.png",
+    "source": "GST-UNet paper, identical to official NeurIPS 2025 proceedings PDF",
+    "label": "Figure 4",
+    "page": 19,
+    "crop_points": [
+      135,
+      71,
+      477,
+      348
+    ],
+    "pixels_per_point": 4,
+    "width": 1368,
+    "height": 1108
+  }
+]
