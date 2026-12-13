@@ -1,0 +1,107 @@
+[
+  {
+    "file": "imgs/overview.png",
+    "source": "Supplied FM4NPP paper (identical to official ICLR proceedings PDF)",
+    "label": "Figure 1",
+    "page": 2,
+    "crop_points": [
+      108,
+      80,
+      504,
+      352
+    ],
+    "pixels_per_point": 4,
+    "width": 1584,
+    "height": 1088
+  },
+  {
+    "file": "imgs/pretraining.png",
+    "source": "Supplied FM4NPP paper (identical to official ICLR proceedings PDF)",
+    "label": "Figure 2",
+    "page": 4,
+    "crop_points": [
+      108,
+      80,
+      504,
+      195
+    ],
+    "pixels_per_point": 5,
+    "width": 1980,
+    "height": 575
+  },
+  {
+    "file": "imgs/adapters.png",
+    "source": "Supplied FM4NPP paper (identical to official ICLR proceedings PDF)",
+    "label": "Figure 3",
+    "page": 5,
+    "crop_points": [
+      108,
+      80,
+      504,
+      196
+    ],
+    "pixels_per_point": 5,
+    "width": 1980,
+    "height": 580
+  },
+  {
+    "file": "imgs/scaling.png",
+    "source": "Supplied FM4NPP paper (identical to official ICLR proceedings PDF)",
+    "label": "Figure 4",
+    "page": 7,
+    "crop_points": [
+      108,
+      80,
+      504,
+      187
+    ],
+    "pixels_per_point": 5,
+    "width": 1980,
+    "height": 535
+  },
+  {
+    "file": "imgs/data-efficiency.png",
+    "source": "Supplied FM4NPP paper (identical to official ICLR proceedings PDF)",
+    "label": "Figure 5",
+    "page": 9,
+    "crop_points": [
+      108,
+      307,
+      504,
+      449
+    ],
+    "pixels_per_point": 5,
+    "width": 1980,
+    "height": 710
+  },
+  {
+    "file": "imgs/track-comparison.png",
+    "source": "Supplied FM4NPP paper (identical to official ICLR proceedings PDF)",
+    "label": "Figure 12, first two rows",
+    "page": 30,
+    "crop_points": [
+      108,
+      80,
+      504,
+      292
+    ],
+    "pixels_per_point": 4,
+    "width": 1584,
+    "height": 848
+  },
+  {
+    "file": "imgs/representation-alignment.png",
+    "source": "Supplied FM4NPP paper (identical to official ICLR proceedings PDF)",
+    "label": "Figure 14",
+    "page": 31,
+    "crop_points": [
+      108,
+      513,
+      504,
+      690
+    ],
+    "pixels_per_point": 4,
+    "width": 1584,
+    "height": 708
+  }
+]
