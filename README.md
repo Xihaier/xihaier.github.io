@@ -8,15 +8,16 @@ Live site: <https://xihaier.github.io>
 
 - Static HTML, CSS, and JavaScript
 - GitHub Pages / Jekyll
-- Bootstrap for the main homepage layout
+- Shared responsive CSS for the homepage and publications page
 - Bulma for project pages
-- jQuery, MathJax, Font Awesome, and Academicons
+- Locally bundled vendor assets for existing project pages
 
 ## Project Structure
 
 ```text
 .
-├── index.html              # Main personal website
+├── index.html              # Profile, research themes, and contact icons
+├── publications.html       # Complete publication list and filter tabs
 ├── _config.yml             # GitHub Pages / Jekyll config
 ├── assets/
 │   ├── css/                # Shared styles and vendor CSS
@@ -58,7 +59,13 @@ http://localhost:8000
 
 ## Updating Content
 
-- Edit `index.html` for homepage content and publications.
+- Edit `index.html` for profile, research themes, and contact icons.
+- Edit `publications.html` for publication entries. Each entry carries `data-venue` and `data-publication-kind` metadata.
+- `assets/css/site.css` and `assets/js/site.js` provide shared styling and mobile navigation.
+- `assets/css/publications.css` and `assets/js/publications.js` provide the folder tabs and filtering: Selected includes ICML/NeurIPS/ICLR main-conference papers, Preprints is empty, and All shows every entry.
+- `assets/js/paper-showcase.js` reads selected main-conference entries from `publications.html` for the homepage carousel, reusing their thumbnails and available Project Page/Paper/Code links. Update the publication entry to update its slide; SCENT currently has only a Paper link.
+- The borderless showcase starts rotating on page load, advances every 3.5 seconds with a 450ms fade, and pauses on hover, keyboard focus, or hidden browser tabs. Its top-right navigation and play/pause controls are hidden. It respects reduced motion and keeps a static featured card without JavaScript or if loading fails.
+- The legacy homepage `#publications` link redirects to `publications.html`.
 - Add homepage images under `assets/img/`.
 - Add or update project pages under `projects/`.
 
