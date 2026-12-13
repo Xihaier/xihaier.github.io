@@ -1,0 +1,107 @@
+[
+  {
+    "file": "imgs/problem.png",
+    "source": "Figure 1",
+    "page": 1,
+    "crop_points": [
+      306,
+      194,
+      543,
+      291
+    ],
+    "width": 948,
+    "height": 388
+  },
+  {
+    "file": "imgs/spatial-fields.png",
+    "source": "Figure 2",
+    "page": 3,
+    "crop_points": [
+      306,
+      65,
+      543,
+      105
+    ],
+    "width": 948,
+    "height": 160,
+    "notes": "Embedded subcaption row excluded; left-to-right panel descriptions are provided in the HTML Figure 2 caption. Original maps and color bars retained."
+  },
+  {
+    "file": "imgs/architecture.png",
+    "source": "Figure 3",
+    "page": 4,
+    "crop_points": [
+      55,
+      71,
+      543,
+      171
+    ],
+    "width": 1952,
+    "height": 400
+  },
+  {
+    "file": "imgs/latent-recovery.png",
+    "source": "Figure 4",
+    "page": 25,
+    "crop_points": [
+      55,
+      524,
+      543,
+      627
+    ],
+    "width": 1952,
+    "height": 412
+  },
+  {
+    "file": "imgs/sensitivity-spatial-direct.png",
+    "source": "Figure 5",
+    "page": 30,
+    "crop_points": [
+      55,
+      96,
+      291,
+      282
+    ],
+    "width": 944,
+    "height": 744
+  },
+  {
+    "file": "imgs/sensitivity-spatial-spillover.png",
+    "source": "Figure 6",
+    "page": 30,
+    "crop_points": [
+      55,
+      421,
+      291,
+      609
+    ],
+    "width": 944,
+    "height": 752
+  },
+  {
+    "file": "imgs/sensitivity-unet-direct.png",
+    "source": "Figure 7",
+    "page": 30,
+    "crop_points": [
+      306,
+      104,
+      543,
+      286
+    ],
+    "width": 948,
+    "height": 728
+  },
+  {
+    "file": "imgs/sensitivity-unet-spillover.png",
+    "source": "Figure 8",
+    "page": 30,
+    "crop_points": [
+      306,
+      433,
+      543,
+      614
+    ],
+    "width": 948,
+    "height": 724
+  }
+]

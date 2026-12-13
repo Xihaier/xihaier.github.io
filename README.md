@@ -24,6 +24,7 @@ Live site: <https://xihaier.github.io>
 │   └── img/                # Homepage and publication images
 └── projects/               # Individual project pages
     ├── CVPR-2026-DINR/
+    ├── ICML-2026-Spatial-Deconfounder/
     ├── ICLR-2024-MMGN/
     └── ICML-2024-HiNOTE/
 ```

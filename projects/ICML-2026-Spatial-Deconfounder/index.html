@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spatial Deconfounder: Interference-Aware Deconfounding for Spatial Causal Inference</title>
+  <meta name="description" content="Spatial Deconfounder uses neighborhood treatments to reconstruct hidden spatial confounding and estimate direct and spillover effects. ICML 2026.">
+  <meta name="keywords" content="spatial causal inference, interference, deconfounding, conditional variational autoencoder, spillover effects, SpaCE">
+  <link rel="canonical" href="https://xihaier.github.io/projects/ICML-2026-Spatial-Deconfounder/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Spatial Deconfounder">
+  <meta property="og:description" content="Interference-Aware Deconfounding for Spatial Causal Inference. A two-stage framework for estimating direct and spillover effects under hidden spatial confounding.">
+  <meta property="og:url" content="https://xihaier.github.io/projects/ICML-2026-Spatial-Deconfounder/">
+  <meta property="og:image" content="https://xihaier.github.io/projects/ICML-2026-Spatial-Deconfounder/imgs/social-preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Spatial Deconfounder title and two-stage architecture">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Spatial Deconfounder">
+  <meta name="twitter:description" content="Interference-Aware Deconfounding for Spatial Causal Inference. ICML 2026.">
+  <meta name="twitter:image" content="https://xihaier.github.io/projects/ICML-2026-Spatial-Deconfounder/imgs/social-preview.png">
+  <link rel="stylesheet" href="../../assets/css/vendor/bulma/bulma.min.css">
+  <link rel="stylesheet" href="../../assets/css/project-page.css">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="../../assets/js/vendor/fontawesome/fontawesome.all.min.js"></script>
+  <script defer src="page.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<nav class="project-nav" aria-label="Project page navigation">
+  <div class="container is-max-desktop nav-inner">
+    <a href="#overview">Overview</a><a href="#abstract">Abstract</a><a href="#method">Method</a><a href="#results">Results</a><a href="#robustness">Robustness</a><a href="#BibTeX">BibTeX</a>
+  </div>
+</nav>
+<main id="main">
+<section class="hero project-hero" id="overview">
+  <div class="hero-body"><div class="container is-max-desktop has-text-centered">
+    <h1 class="title is-1 publication-title"><span class="title-prefix">Spatial Deconfounder</span>Interference-Aware Deconfounding<br class="is-hidden-mobile"> for Spatial Causal Inference</h1>
+    <div class="is-size-5 publication-authors">
+      <span class="author-block">Ayush Khot<sup>1</sup>,</span>
+      <span class="author-block">Miruna Oprescu<sup>2</sup>,</span>
+      <span class="author-block">Maresa Schr&ouml;der<sup>3</sup>,</span>
+      <span class="author-block">Ai Kagawa<sup>4</sup>,</span>
+      <span class="author-block"><a href="https://xihaier.github.io/">Xihaier Luo</a><sup>4</sup></span>
+    </div>
+    <div class="publication-authors affiliations">
+      <span class="author-block"><sup>1</sup>University of Illinois at Urbana-Champaign</span><br>
+      <span class="author-block"><sup>2</sup>Cornell University, Cornell Tech</span><br>
+      <span class="author-block"><sup>3</sup>LMU Munich, Munich Center for Machine Learning (MCML)</span><br>
+      <span class="author-block"><sup>4</sup>Computing and Data Sciences, Brookhaven National Laboratory</span>
+    </div>
+    <p class="publication-venue">International Conference on Machine Learning (ICML) 2026</p>
+    <p class="tagline"><strong>Use interference to reveal hidden spatial confounding.</strong> A C-VAE learns a substitute confounder from local treatment patterns; an adjusted outcome model then estimates direct and spillover effects.</p>
+    <div class="publication-links hero-links" role="group" aria-label="Paper resources">
+      <a class="external-link button is-normal is-rounded is-dark" href="https://arxiv.org/pdf/2510.08762v2" target="_blank" rel="noopener"><span class="icon" aria-hidden="true"><i class="fas fa-file-pdf"></i></span><span>Paper</span></a>
+      <a class="external-link button is-normal is-rounded is-dark" href="https://github.com/moprescu/Spatial-Deconfounder" target="_blank" rel="noopener"><span class="icon" aria-hidden="true"><i class="fab fa-github"></i></span><span>Code</span></a>
+      <a class="external-link button is-normal is-rounded is-dark" href="https://icml.cc/media/icml-2026/Slides/62870.pdf" target="_blank" rel="noopener"><span class="icon" aria-hidden="true"><i class="fas fa-chalkboard"></i></span><span>Slides</span></a>
+      <a class="external-link button is-normal is-rounded is-dark" href="https://icml.cc/media/PosterPDFs/ICML%202026/62870.png?t=1781562581.4029775" target="_blank" rel="noopener"><span class="icon" aria-hidden="true"><i class="fas fa-image"></i></span><span>Poster</span></a>
+      <a class="external-link button is-normal is-rounded is-dark" href="https://arxiv.org/abs/2510.08762v2" target="_blank" rel="noopener"><span>arXiv</span></a>
+    </div>
+    <div class="tag-row" aria-label="Key concepts"><span class="paper-pill">Spatial interference</span><span class="paper-pill">Hidden confounding</span><span class="paper-pill">Direct + spillover effects</span></div>
+    <figure class="figure-slot hero-figure"><a class="figure-link" href="imgs/architecture.png" target="_blank" rel="noopener" aria-label="Open full-size Two-stage architecture: a conditional variational autoencoder learns a spatial substitute confounder, which enters a potential outcome model and causal-effect contrasts."><img src="imgs/architecture.png" width="1952" height="400" alt="Two-stage architecture: a conditional variational autoencoder learns a spatial substitute confounder, which enters a potential outcome model and causal-effect contrasts." fetchpriority="high"></a><figcaption>Figure 3. First reconstruct a substitute confounder from treatments and covariates; then adjust the outcome model to estimate direct and spillover effects.</figcaption></figure>
+  </div></div>
+</section>
+<section class="section section-block section-soft" id="abstract">
+  <div class="container is-max-desktop">
+    <div class="section-heading"><span class="eyebrow">Abstract</span><h2>Neighborhood treatments reveal a shared hidden field.</h2></div>
+    <div class="abstract-panel">
+      <p class="narrative-summary">A single treatment type provides multiple views of a shared spatial driver: a site's own exposure and the exposures of its neighbors. Spatial Deconfounder uses this <strong>multi-cause signal</strong> to jointly address interference and unobserved confounding. First, a C-VAE with a spatial prior reconstructs a substitute confounder. Then, a flexible outcome model adjusts for it to estimate direct and spillover effects. Identification follows under the paper's assumptions; experiments extend SpaCE with interference and masked confounders.</p>
+      <details class="abstract-details"><summary>Read the full abstract</summary><p>Causal inference in spatial domains faces two intertwined challenges: (1) unmeasured spatial factors, such as weather, air pollution, or mobility, that confound treatment and outcome, and (2) interference from nearby treatments that violate standard no-interference assumptions. While existing methods typically address one by assuming away the other, we show they are deeply connected: interference reveals structure in the latent confounder. Leveraging this insight, we propose the Spatial Deconfounder, a two-stage method that reconstructs a substitute confounder from local treatment vectors using a conditional variational autoencoder (C-VAE) with a spatial prior, then estimates causal effects with a flexible outcome model. We show that this enables nonparametric identification of direct and spillover effects under weak assumptions&mdash;without multiple treatment types or a known latent-field model. Empirically, we extend SpaCE, a benchmark suite for spatial confounding, to include treatment interference, and show that the Spatial Deconfounder consistently improves effect estimation across real-world environmental health and social science datasets. By turning local interference into a multi-cause proxy for latent spatial confounding, our framework advances robust causal inference for spatial data.</p></details>
+      <div class="contribution-list"><div class="contribution-item">Use local and neighboring treatments as a multi-cause signal.</div><div class="contribution-item">Reconstruct a substitute for a shared hidden spatial field.</div><div class="contribution-item">Estimate direct and spillover effects with flexible outcome models.</div></div>
+    </div>
+  </div>
+</section>
+<section class="section section-block" id="problem">
+  <div class="container is-max-desktop">
+    <div class="section-heading"><span class="eyebrow">The problem</span><h2>What happens here depends on what happens nearby.</h2></div>
+    <div class="problem-grid"><div class="overview-copy"><p>Pollution in one region can affect health in neighboring regions. At the same time, a hidden factor such as humidity can influence both pollution and mortality across many locations.</p><p class="caption">Ignoring either spillover or hidden confounding can bias causal estimates. Spatial Deconfounder uses their shared spatial structure to inform adjustment.</p><span class="estimand">Direct effect: change a site's own treatment.</span><span class="estimand">Spillover effect: change its neighbors' treatments.</span></div><figure class="figure-slot "><a class="figure-link" href="imgs/problem.png" target="_blank" rel="noopener" aria-label="Open full-size Spatial data, a neighborhood grid, and a causal graph connecting covariates, treatments, the unobserved spatial field, and the outcome."><img src="imgs/problem.png" width="948" height="388" alt="Spatial data, a neighborhood grid, and a causal graph connecting covariates, treatments, the unobserved spatial field, and the outcome." loading="lazy"></a><figcaption>How spatial interference and hidden confounding affect causal identification.</figcaption></figure></div>
+    <div class="recovery-figure"><figure class="figure-slot "><a class="figure-link" href="imgs/spatial-fields.png" target="_blank" rel="noopener" aria-label="Open full-size Three maps of the continental United States showing summer humidity, PM2.5, and respiratory and cardiovascular mortality."><img src="imgs/spatial-fields.png" width="948" height="160" alt="Three maps of the continental United States showing summer humidity, PM2.5, and respiratory and cardiovascular mortality." loading="lazy"></a><figcaption>Figure 2. From left to right, normalized summer humidity <var>U</var>(s), PM2.5 exposure <var>A</var><sub>s</sub>, and respiratory and cardiovascular mortality <var>Y</var><sub>s</sub> illustrate shared spatial structure across the continental United States. Humidity varies smoothly across space, exposure shows more local heterogeneity, and mortality reflects broader regional health patterns.</figcaption></figure></div>
+  </div>
+</section>
+<section class="section section-block section-soft" id="method">
+  <div class="container is-max-desktop">
+    <div class="section-heading"><span class="eyebrow">Method</span><h2>Reconstruct the confounder, then estimate effects.</h2><p>The first stage models treatment assignment without outcomes. The second stage uses the learned substitute confounder to adjust outcome predictions.</p></div>
+    <div class="method-grid">
+      <article class="method-card is-deconfounder"><span class="eyebrow">Stage 1</span><h3>Reconstruct hidden structure</h3><p class="rq-copy">A C-VAE encodes each site's treatment, neighboring treatments, and observed covariates into a latent representation. A Gaussian Markov random field prior encourages spatial dependence.</p><div class="pipeline-list"><span>Own + neighborhood treatments and covariates</span><span>C-VAE with a spatial prior</span><span>Substitute confounder Z&#770;</span></div><div class="equation " tabindex="0" role="region" aria-label="Substitute confounder Z hat at site s is the posterior mean of Z s under the fitted C-VAE."><math xmlns="http://www.w3.org/1998/Math/MathML" display="block" aria-label="Substitute confounder Z hat at site s is the posterior mean of Z s under the fitted C-VAE."><msub><mover accent="true"><mi>Z</mi><mo>^</mo></mover><mi>s</mi></msub><mo>=</mo><msub><mi>𝔼</mi><msub><mi>q</mi><mi>φ</mi></msub></msub><mo>[</mo><msub><mi>Z</mi><mi>s</mi></msub><mo>]</mo></math></div><p class="caption">The fitted encoder provides the posterior mean Z&#770;. Outcomes are excluded from this stage.</p></article>
+      <article class="method-card"><span class="eyebrow">Stage 2</span><h3>Estimate causal contrasts</h3><p class="rq-copy">A flexible outcome model conditions on treatments, covariates, and the reconstructed confounder. Plug-in contrasts vary either the site's treatment or its neighbors' treatments.</p><div class="pipeline-list"><span>Treatments + covariates + substitute confounder</span><span>Potential outcome model</span><span>Direct and spillover effect estimates</span></div><div class="equation " tabindex="0" role="region" aria-label="Predicted outcome at site s is h of own and neighboring treatments, own and neighboring covariates, and the substitute confounder."><math xmlns="http://www.w3.org/1998/Math/MathML" display="block" aria-label="Predicted outcome at site s is h of own and neighboring treatments, own and neighboring covariates, and the substitute confounder."><msub><mover accent="true"><mi>Y</mi><mo>^</mo></mover><mi>s</mi></msub><mo>=</mo><mi>h</mi><mo>(</mo><msub><mi>A</mi><mi>s</mi></msub><mo>,</mo><msub><mi>A</mi><msub><mi>N</mi><mi>s</mi></msub></msub><mo>,</mo><msub><mi>X</mi><mi>s</mi></msub><mo>,</mo><msub><mi>X</mi><msub><mi>N</mi><mi>s</mi></msub></msub><mo>,</mo><msub><mover accent="true"><mi>Z</mi><mo>^</mo></mover><mi>s</mi></msub><mo>)</mo></math></div><p class="caption">Experiments use SPATIAL+ and U-Net outcome heads.</p></article>
+    </div>
+
+    <div class="effect-section">
+      <div class="section-heading"><span class="eyebrow">Causal effects</span><h3>Vary own treatment or neighborhood exposure.</h3><p>Y<sub>s</sub>(a, a<sub>N<sub>s</sub></sub>) denotes the potential outcome at site s. Each contrast changes one exposure while holding the other fixed.</p></div>
+      <div class="effect-grid">
+        <article class="effect-card"><h4>Direct effect</h4><div class="equation equation-contrast" tabindex="0" role="region" aria-label="Average direct effect: expected outcome under own treatment one minus own treatment zero, with neighboring treatments fixed."><math xmlns="http://www.w3.org/1998/Math/MathML" display="block" aria-label="Average direct effect: expected outcome under own treatment one minus own treatment zero, with neighboring treatments fixed."><mtable columnalign="left" rowspacing="0.45em"><mtr><mtd><msub><mi>τ</mi><mtext>dir</mtext></msub><mo>=</mo><mi>𝔼</mi><mo>[</mo></mtd></mtr><mtr><mtd><mspace width="0.75em"/><msub><mi>Y</mi><mi>s</mi></msub><mo>(</mo><mn>1</mn><mo>,</mo><msub><mi>a</mi><msub><mi>N</mi><mi>s</mi></msub></msub><mo>)</mo><mo>−</mo><msub><mi>Y</mi><mi>s</mi></msub><mo>(</mo><mn>0</mn><mo>,</mo><msub><mi>a</mi><msub><mi>N</mi><mi>s</mi></msub></msub><mo>)</mo><mo>]</mo></mtd></mtr></mtable></math></div><p>Change the site's own treatment; hold its neighbors' treatments fixed.</p></article>
+        <article class="effect-card"><h4>Spillover effect</h4><div class="equation equation-contrast" tabindex="0" role="region" aria-label="Average spillover effect: expected outcome under two different neighboring treatment assignments, holding own treatment fixed."><math xmlns="http://www.w3.org/1998/Math/MathML" display="block" aria-label="Average spillover effect: expected outcome under two different neighboring treatment assignments, holding own treatment fixed."><mtable columnalign="left" rowspacing="0.45em"><mtr><mtd><msub><mi>τ</mi><mtext>spill</mtext></msub><mo>=</mo><mi>𝔼</mi><mo>[</mo></mtd></mtr><mtr><mtd><mspace width="0.75em"/><msub><mi>Y</mi><mi>s</mi></msub><mo>(</mo><mi>a</mi><mo>,</mo><msup><msub><mi>a</mi><msub><mi>N</mi><mi>s</mi></msub></msub><mrow><mo>(</mo><mn>1</mn><mo>)</mo></mrow></msup><mo>)</mo><mo>−</mo><msub><mi>Y</mi><mi>s</mi></msub><mo>(</mo><mi>a</mi><mo>,</mo><msup><msub><mi>a</mi><msub><mi>N</mi><mi>s</mi></msub></msub><mrow><mo>(</mo><mn>0</mn><mo>)</mo></mrow></msup><mo>)</mo><mo>]</mo></mtd></mtr></mtable></math></div><p>Change neighboring treatments; hold the site's own treatment fixed.</p></article>
+      </div>
+    </div>
+    <div class="ke-callout"><strong>Check treatment-model fit.</strong> Held-out posterior predictive checks compare observed and replicated assignments. The paper considers models with 0.25 &lt; p &lt; 0.75. These checks assess fit; they do not establish causal identification.</div>
+  </div>
+</section>
+<section class="section section-block" id="results">
+  <div class="container is-max-desktop">
+    <div class="section-heading"><span class="eyebrow">Quantitative results</span><h2>Direct and spillover effects on spatial benchmarks.</h2><p>We extend SpaCE with localized interference under local and spatial confounding, then mask influential covariates. The PM2.5-to-mortality and sulfate-to-PM2.5 tasks use real environmental data with semi-synthetic outcomes and known counterfactuals.</p></div>
+
+    <div class="experiment-highlights" aria-label="Experimental takeaways">
+      <article><span class="stat-label">Local confounding</span><strong>0.02 DIR / 0.02 SPILL</strong><p>C-VAE-SPATIAL+, R = 1; PM2.5 &rarr; mortality; hidden population density. Mean standardized absolute bias.</p></article>
+      <article><span class="stat-label">Spatial confounding</span><strong>Flexible outcome adjustment</strong><p>A U-Net head handles neighborhood covariates. The strongest method varies by effect and environment.</p></article>
+      <article><span class="stat-label">Latent recovery</span><strong>Shared spatial structure</strong><p>The second latent principal component mirrors broad humidity patterns, providing qualitative evidence of recovery.</p></article>
+    </div>
+    <article class="result-block"><h3>Local confounding</h3><p>With population density held out, C-VAE-SPATIAL+ achieves 0.02 standardized absolute bias for both effects at R = 1. SPATIAL matches direct-effect bias but does not report spillovers; exposure mapping and DURBIN have higher spillover bias in this comparison.</p><div class="table-scroll" role="region" aria-label="Local confounding: PM2.5 → mortality; hidden population density; rᵈ = 1" tabindex="0"><table class="results-table"><caption>Local confounding: PM2.5 → mortality; hidden population density; rᵈ = 1</caption><thead><tr><th scope="col">Method</th><th scope="col"><abbr title="Standardized absolute bias of the direct effect">DIR</abbr> &darr;</th><th scope="col"><abbr title="Standardized absolute bias of the spillover effect">SPILL</abbr> &darr;</th><th scope="col"><abbr title="Posterior predictive-check p-value">p</abbr></th></tr></thead><tbody><tr class="ours"><th scope="row">C-VAE-SPATIAL+ (R = 1)</th><td>0.02 ± 0.01</td><td>0.02 ± 0.00</td><td>0.51 ± 0.07</td></tr><tr class="ours"><th scope="row">C-VAE-SPATIAL+ (R = 2)</th><td>0.04 ± 0.01</td><td>0.04 ± 0.01</td><td>0.50 ± 0.05</td></tr><tr><th scope="row">E-MAP-SPATIAL+ (R = 1)</th><td>0.04 ± 0.02</td><td>0.07 ± 0.07</td><td>n/a</td></tr><tr><th scope="row">DURBIN</th><td>0.03 ± 0.00</td><td>0.07 ± 0.00</td><td>n/a</td></tr><tr><th scope="row">SPATIAL+</th><td>0.05 ± 0.02</td><td>n/a</td><td>n/a</td></tr><tr><th scope="row">SPATIAL</th><td>0.02 ± 0.00</td><td>n/a</td><td>n/a</td></tr></tbody></table></div><p class="table-note">Selected rows from paper Table 1 (page 8), also shown in the poster and slide 9. Mean standardized absolute bias &plusmn; 95% confidence interval over 10 runs. Lower is better; n/a means the effect is not reported for that method. R is the model's neighborhood radius; rᵈ is the data-generation radius. Predictive-check p-values near 0.5 indicate treatment-model fit, not proof of causal identification.</p></article>
+    <article class="result-block"><h3>Spatial confounding</h3><p>The flexible C-VAE-UNET outcome head handles neighborhood covariates. In this sulfate setting, R = 2 improves direct-effect bias over UNET, while UNET and DURBIN achieve lower spillover bias. No method dominates every metric.</p><div class="table-scroll" role="region" aria-label="Spatial confounding: sulfate → PM2.5; hidden organic carbon; rᵈ = 1" tabindex="0"><table class="results-table"><caption>Spatial confounding: sulfate → PM2.5; hidden organic carbon; rᵈ = 1</caption><thead><tr><th scope="col">Method</th><th scope="col"><abbr title="Standardized absolute bias of the direct effect">DIR</abbr> &darr;</th><th scope="col"><abbr title="Standardized absolute bias of the spillover effect">SPILL</abbr> &darr;</th><th scope="col"><abbr title="Posterior predictive-check p-value">p</abbr></th></tr></thead><tbody><tr class="ours"><th scope="row">C-VAE-UNET (R = 1)</th><td>0.09 ± 0.00</td><td>0.12 ± 0.02</td><td>0.48 ± 0.05</td></tr><tr class="ours"><th scope="row">C-VAE-UNET (R = 2)</th><td>0.06 ± 0.01</td><td>0.07 ± 0.03</td><td>0.54 ± 0.03</td></tr><tr><th scope="row">UNET</th><td>0.07 ± 0.02</td><td>0.05 ± 0.02</td><td>n/a</td></tr><tr><th scope="row">E-MAP-SPATIAL+ (R = 1)</th><td>0.10 ± 0.07</td><td>0.05 ± 0.01</td><td>n/a</td></tr><tr><th scope="row">DURBIN</th><td>0.13 ± 0.00</td><td>0.01 ± 0.00</td><td>n/a</td></tr></tbody></table></div><p class="table-note">Selected rows from paper Table 2 (page 8), also shown in the poster and slide 10, with the same metric and 10-run reporting convention. <a href="https://arxiv.org/pdf/2510.08762v2#page=8" target="_blank" rel="noopener">Read the complete comparisons in the paper &rarr;</a></p></article>
+    <article class="result-block recovery-figure"><h3>Recovering spatial structure</h3><p>PC1 captures treatment patterns, while PC2 partially recovers the broad structure of held-out summer humidity. This provides qualitative evidence that the inferred representation contains shared spatial information.</p><figure class="figure-slot "><a class="figure-link" href="imgs/latent-recovery.png" target="_blank" rel="noopener" aria-label="Open full-size US maps compare true summer humidity with the first and second principal components of the reconstructed latent space."><img src="imgs/latent-recovery.png" width="1952" height="412" alt="US maps compare true summer humidity with the first and second principal components of the reconstructed latent space." loading="lazy"></a><figcaption>Figure 4. The first latent principal component captures treatment patterns; the second partially recovers large-scale structure of the held-out humidity field.</figcaption></figure></article>
+    <article class="method-card case-study"><span class="eyebrow">Real-world case study &middot; Appendix E.5</span><h3>Arctic radiation and sea ice</h3><p>Under a 5% reduction in downward longwave radiation, C-VAE-UNET predicts a 1.5% annual increase and a 5% summer increase in sea ice concentration. The summer response has the expected direction and a magnitude close to controlled climate-model evidence. This is a qualitative comparison, rather than validation against known causal ground truth.</p></article>
+  </div>
+</section>
+<section class="section section-block section-soft" id="robustness">
+  <div class="container is-max-desktop">
+    <div class="section-heading"><span class="eyebrow">Robustness and scope</span><h2>Understanding where the method works.</h2><p>Appendix E studies treatment sparsity, single-cause confounders, asymmetric interference, coupled confounding and spillover, and hyperparameter sensitivity.</p></div>
+    <div class="limitations-panel"><h3 class="section-title">Identification depends on structure.</h3><p class="limitations-copy">Theorem 1 requires the paper's Assumptions 1&ndash;5, a piecewise-constant substitute confounder, and separable outcome structure. The result does not guarantee identification for arbitrary spatial data or arbitrary C-VAEs.</p><ul><li>Hidden confounding must be shared across sites; purely local confounders must be observed.</li><li>Localized interference, positivity, and recoverable substitute confounders are required.</li><li>Highly localized hidden confounding, poor support, and confounder-modulated spillovers can degrade performance.</li></ul></div>
+    <details class="sensitivity-details"><summary>Explore hyperparameter and neighborhood-radius sensitivity</summary><p class="caption">Figures 5&ndash;8 from Appendix E.6. Each plot varies one hyperparameter while the others are optimized conditionally. Click a figure to inspect it at full resolution.</p><div class="result-figure-grid"><figure class="figure-slot "><a class="figure-link" href="imgs/sensitivity-spatial-direct.png" target="_blank" rel="noopener" aria-label="Open full-size Four plots of direct-effect error versus KL weight, latent dimension, weight decay, and learning rate for C-VAE-SPATIAL+."><img src="imgs/sensitivity-spatial-direct.png" width="944" height="744" alt="Four plots of direct-effect error versus KL weight, latent dimension, weight decay, and learning rate for C-VAE-SPATIAL+." loading="lazy"></a><figcaption>Figure 5. Direct-effect sensitivity for C-VAE-SPATIAL+ across hyperparameters and neighborhood radii.</figcaption></figure><figure class="figure-slot "><a class="figure-link" href="imgs/sensitivity-spatial-spillover.png" target="_blank" rel="noopener" aria-label="Open full-size Four plots of spillover-effect error versus hyperparameters for C-VAE-SPATIAL+."><img src="imgs/sensitivity-spatial-spillover.png" width="944" height="752" alt="Four plots of spillover-effect error versus hyperparameters for C-VAE-SPATIAL+." loading="lazy"></a><figcaption>Figure 6. Spillover-effect sensitivity for C-VAE-SPATIAL+; shaded error bars show 95% confidence intervals.</figcaption></figure><figure class="figure-slot "><a class="figure-link" href="imgs/sensitivity-unet-direct.png" target="_blank" rel="noopener" aria-label="Open full-size Four plots of direct-effect error versus hyperparameters for C-VAE-UNET."><img src="imgs/sensitivity-unet-direct.png" width="948" height="728" alt="Four plots of direct-effect error versus hyperparameters for C-VAE-UNET." loading="lazy"></a><figcaption>Figure 7. Direct-effect sensitivity for C-VAE-UNET across hyperparameters and neighborhood radii.</figcaption></figure><figure class="figure-slot "><a class="figure-link" href="imgs/sensitivity-unet-spillover.png" target="_blank" rel="noopener" aria-label="Open full-size Four plots of spillover-effect error versus hyperparameters for C-VAE-UNET."><img src="imgs/sensitivity-unet-spillover.png" width="948" height="724" alt="Four plots of spillover-effect error versus hyperparameters for C-VAE-UNET." loading="lazy"></a><figcaption>Figure 8. Spillover-effect sensitivity for C-VAE-UNET across hyperparameters and neighborhood radii.</figcaption></figure></div></details>
+  </div>
+</section>
+<section class="section section-block" id="BibTeX">
+  <div class="container is-max-desktop content">
+    <div class="bibtex-header"><h2 class="title is-3">BibTeX</h2><button class="button is-small copy-button" type="button" id="copy-citation">Copy BibTeX</button></div>
+    <pre class="bibtex-box"><code id="bibtex-code">@inproceedings{khot2026spatial,
+  title={Spatial Deconfounder: Interference-Aware Deconfounding for Spatial Causal Inference},
+  author={Khot, Ayush and Oprescu, Miruna and Schr{\"o}der, Maresa and Kagawa, Ai and Luo, Xihaier},
+  booktitle={Proceedings of the 43rd International Conference on Machine Learning},
+  series={Proceedings of Machine Learning Research},
+  volume={306},
+  year={2026},
+  url={https://arxiv.org/abs/2510.08762v2}
+}</code></pre>
+    <p class="copy-status" role="status" id="copy-status" aria-live="polite"></p>
+  </div>
+</section>
+</main>
+<footer class="footer">
+    <div class="container">
+      <div class="columns is-centered">
+        <div class="column is-8">
+          <div class="content"><p class="back-home"><a href="../../">Back to Xihaier Luo's homepage</a></p>
+            <p>"耶和华啊，你所造的何其多！都是你用智慧造成的；遍地满了你的丰富。" - 诗篇 104:24</p>
+            <p>"O LORD, how manifold are thy works! in wisdom hast thou made them all: the earth is full of thy riches." - Psalm 104:24</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
