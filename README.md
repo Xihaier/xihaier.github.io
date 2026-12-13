@@ -25,6 +25,7 @@ Live site: <https://xihaier.github.io>
 └── projects/               # Individual project pages
     ├── CVPR-2026-DINR/
     ├── ICLR-2026-FM4NPP/
+    ├── ICLR-2026-OmniField/
     ├── ICML-2026-Spatial-Deconfounder/
     ├── NeurIPS-2026-ACES/
     ├── NeurIPS-2025-GST-UNet/

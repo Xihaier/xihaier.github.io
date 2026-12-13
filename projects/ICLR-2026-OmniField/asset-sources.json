@@ -1,0 +1,77 @@
+[
+  {
+    "file": "imgs/architecture.png",
+    "source": "Supplied OmniField paper; byte-identical to official ICLR proceedings PDF",
+    "label": "Figure 2",
+    "page": 4,
+    "crop_points": [
+      108,
+      74,
+      504,
+      284
+    ],
+    "pixels_per_point": 5,
+    "width": 1980,
+    "height": 1050
+  },
+  {
+    "file": "imgs/data-challenges.png",
+    "source": "Supplied OmniField paper; byte-identical to official ICLR proceedings PDF",
+    "label": "Figure 1",
+    "page": 2,
+    "crop_points": [
+      108,
+      74,
+      504,
+      217
+    ],
+    "pixels_per_point": 5,
+    "width": 1980,
+    "height": 715
+  },
+  {
+    "file": "imgs/climate-forecast.png",
+    "source": "Supplied OmniField paper; byte-identical to official ICLR proceedings PDF",
+    "label": "Figure 3",
+    "page": 5,
+    "crop_points": [
+      108,
+      74,
+      504,
+      281
+    ],
+    "pixels_per_point": 5,
+    "width": 1980,
+    "height": 1035
+  },
+  {
+    "file": "imgs/multimodal-gains.png",
+    "source": "Supplied OmniField paper; byte-identical to official ICLR proceedings PDF",
+    "label": "Figure 4",
+    "page": 7,
+    "crop_points": [
+      108,
+      74,
+      504,
+      232
+    ],
+    "pixels_per_point": 5,
+    "width": 1980,
+    "height": 790
+  },
+  {
+    "file": "imgs/noise-and-nowcasting.png",
+    "source": "Supplied OmniField paper; byte-identical to official ICLR proceedings PDF",
+    "label": "Figure 5",
+    "page": 9,
+    "crop_points": [
+      108,
+      74,
+      504,
+      175
+    ],
+    "pixels_per_point": 5,
+    "width": 1980,
+    "height": 505
+  }
+]
