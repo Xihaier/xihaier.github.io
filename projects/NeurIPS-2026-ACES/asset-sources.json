@@ -1,0 +1,92 @@
+[
+  {
+    "file": "imgs/sampling-comparison.png",
+    "source": "paper",
+    "label": "Figure 1",
+    "page": 2,
+    "crop_points": [
+      108,
+      72,
+      504,
+      162
+    ],
+    "pixels_per_point": 5,
+    "width": 1980,
+    "height": 450
+  },
+  {
+    "file": "imgs/aces-overview.png",
+    "source": "paper",
+    "label": "Figure 2",
+    "page": 4,
+    "crop_points": [
+      145,
+      247,
+      468,
+      383
+    ],
+    "pixels_per_point": 5,
+    "width": 1615,
+    "height": 680
+  },
+  {
+    "file": "imgs/training-efficiency.png",
+    "source": "paper",
+    "label": "Figure 3",
+    "page": 9,
+    "crop_points": [
+      108,
+      61,
+      504,
+      262
+    ],
+    "pixels_per_point": 5,
+    "width": 1980,
+    "height": 1005
+  },
+  {
+    "file": "imgs/component-ablation.png",
+    "source": "paper",
+    "label": "Figure 4",
+    "page": 10,
+    "crop_points": [
+      108,
+      72,
+      278,
+      187
+    ],
+    "pixels_per_point": 7,
+    "width": 1190,
+    "height": 805
+  },
+  {
+    "file": "imgs/optimization-proxy.png",
+    "source": "paper",
+    "label": "Figure 5",
+    "page": 10,
+    "crop_points": [
+      284,
+      71,
+      504,
+      186
+    ],
+    "pixels_per_point": 6,
+    "width": 1320,
+    "height": 690
+  },
+  {
+    "file": "imgs/bias-variance-illustration.png",
+    "source": "poster",
+    "label": "Central illustrative gradient sketch",
+    "page": 1,
+    "crop_points": [
+      1145,
+      750,
+      2825,
+      1405
+    ],
+    "pixels_per_point": 1.5,
+    "width": 2521,
+    "height": 983
+  }
+]
