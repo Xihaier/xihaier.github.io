@@ -28,6 +28,7 @@ Live site: <https://xihaier.github.io>
     ├── ICML-2026-Spatial-Deconfounder/
     ├── NeurIPS-2026-ACES/
     ├── NeurIPS-2025-GST-UNet/
+    ├── NeurIPS-2025-STACI/
     ├── ICLR-2024-MMGN/
     └── ICML-2024-HiNOTE/
 ```
