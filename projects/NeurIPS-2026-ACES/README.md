@@ -41,13 +41,13 @@ All required figures are already extracted and included. `asset-sources.json` re
 
 | Asset | Source | Purpose | Status |
 | --- | --- | --- | --- |
-| `imgs/sampling-comparison.png` | Paper Figure 1, page 2 | Main teaser: ground truth, loss, uniform, pointwise, ACES | Included |
-| `imgs/aces-overview.png` | Paper Figure 2, page 4 | Adaptive partitioning and region weighting | Included |
-| `imgs/training-efficiency.png` | Paper Figure 3, page 9 | Iteration and wall-clock convergence | Included |
-| `imgs/component-ablation.png` | Paper Figure 4, page 10 | Contributions of partitioning and weighting | Included |
-| `imgs/optimization-proxy.png` | Paper Figure 5, page 10 | Empirical proxy comparisons at shared checkpoints | Included |
-| `imgs/bias-variance-illustration.png` | Poster, central panel | Illustrative alignment–variance tradeoff | Included |
-| `imgs/social-preview.png` | Title and paper Figure 1 | Social preview, 1200 × 630 | Included |
+| `imgs/sampling-comparison.webp` | Paper Figure 1, page 2 | Main teaser: ground truth, loss, uniform, pointwise, ACES | Included |
+| `imgs/aces-overview.webp` | Paper Figure 2, page 4 | Adaptive partitioning and region weighting | Included |
+| `imgs/training-efficiency.webp` | Paper Figure 3, page 9 | Iteration and wall-clock convergence | Included |
+| `imgs/component-ablation.webp` | Paper Figure 4, page 10 | Contributions of partitioning and weighting | Included |
+| `imgs/optimization-proxy.webp` | Paper Figure 5, page 10 | Empirical proxy comparisons at shared checkpoints | Included |
+| `imgs/bias-variance-illustration.webp` | Poster, central panel | Illustrative alignment–variance tradeoff | Included |
+| `imgs/social-preview.webp` | Title and paper Figure 1 | Social preview, 1200 × 630 | Included |
 
 ### Optional assets to improve or extend the page
 

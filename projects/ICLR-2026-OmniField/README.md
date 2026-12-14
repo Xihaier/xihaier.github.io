@@ -40,12 +40,12 @@ All five main-paper figures have been extracted. `asset-sources.json` records so
 
 | Asset | Source | Placement |
 | --- | --- | --- |
-| `imgs/architecture.png` | Figure 2, page 4 | Header architecture |
-| `imgs/data-challenges.png` | Figure 1, page 2 | Problem setup |
-| `imgs/climate-forecast.png` | Figure 3, page 5 | Forecast examples |
-| `imgs/multimodal-gains.png` | Figure 4, page 7 | Fusion and EPA-AQS comparisons |
-| `imgs/noise-and-nowcasting.png` | Figure 5, page 9 | Noise training and RainNet experiments |
-| `imgs/social-preview.png` | Title and Figure 3 | Sharing metadata |
+| `imgs/architecture.webp` | Figure 2, page 4 | Header architecture |
+| `imgs/data-challenges.webp` | Figure 1, page 2 | Problem setup |
+| `imgs/climate-forecast.webp` | Figure 3, page 5 | Forecast examples |
+| `imgs/multimodal-gains.webp` | Figure 4, page 7 | Fusion and EPA-AQS comparisons |
+| `imgs/noise-and-nowcasting.webp` | Figure 5, page 9 | Noise training and RainNet experiments |
+| `imgs/social-preview.webp` | Title and Figure 3 | Sharing metadata |
 
 No additional figures or results are required to finish this page. Optional improvements:
 

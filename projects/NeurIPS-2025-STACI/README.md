@@ -42,10 +42,10 @@ All three scientific figures in the main paper have been extracted. `asset-sourc
 
 | Asset | Source | Use |
 | --- | --- | --- |
-| `imgs/pipeline.png` | Figure 1, page 4 | Header workflow |
-| `imgs/aod-comparison.png` | Figure 2, page 9 | Reconstructed means and interval widths |
-| `imgs/ablations.png` | Figure 3, page 9 | Expandable robustness analysis |
-| `imgs/social-preview.png` | Title and Figure 1 | Social-sharing metadata |
+| `imgs/pipeline.webp` | Figure 1, page 4 | Header workflow |
+| `imgs/aod-comparison.webp` | Figure 2, page 9 | Reconstructed means and interval widths |
+| `imgs/ablations.webp` | Figure 3, page 9 | Expandable robustness analysis |
+| `imgs/social-preview.webp` | Title and Figure 1 | Social-sharing metadata |
 
 No additional figures/results are required for this page. Optional improvements:
 

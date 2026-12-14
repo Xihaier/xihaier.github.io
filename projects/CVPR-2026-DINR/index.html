@@ -6,13 +6,13 @@
   <meta property="og:title" content="DINR: Dynamical Implicit Neural Representations">
   <meta property="og:description" content="DINR introduces continuous latent dynamics for implicit neural representations, improving expressivity, trainability, and high-frequency reconstruction across visual and scientific data.">
   <meta property="og:url" content="https://xihaier.github.io/projects/CVPR-2026-DINR/">
-  <meta property="og:image" content="imgs/FFNet.gif">
+  <meta property="og:image" content="imgs/FFNet-poster.webp">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
 
   <meta name="twitter:title" content="DINR: Dynamical Implicit Neural Representations">
   <meta name="twitter:description" content="A dynamical latent-evolution framework for implicit neural representations with stronger high-frequency fidelity and training dynamics.">
-  <meta name="twitter:image" content="imgs/FFNet.gif">
+  <meta name="twitter:image" content="imgs/FFNet-poster.webp">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="keywords" content="implicit neural representations, neural ODE, dynamical systems, spectral bias, scientific data compression, neural fields">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -20,10 +20,6 @@
   <title>DINR: Dynamical Implicit Neural Representations</title>
 
   <link rel="stylesheet" href="../../assets/css/vendor/bulma/bulma.min.css">
-  <link rel="stylesheet" href="../../assets/css/vendor/bulma/bulma-carousel.min.css">
-  <link rel="stylesheet" href="../../assets/css/vendor/bulma/bulma-slider.min.css">
-  <link rel="stylesheet" href="../../assets/css/vendor/fontawesome/fontawesome.all.min.css">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
   <link rel="stylesheet" href="../../assets/css/project-page.css">
 
   <style>
@@ -501,7 +497,8 @@
       margin-bottom: 0.7rem;
     }
 
-    .gif-card img {
+    .gif-card img,
+    .gif-card video {
       display: block;
       width: 100%;
       aspect-ratio: 1 / 1;
@@ -634,6 +631,11 @@
         grid-column: auto;
       }
 
+      .section-block .columns {
+        margin-left: 0;
+        margin-right: 0;
+      }
+
       .project-nav .nav-inner {
         justify-content: flex-start;
         overflow-x: auto;
@@ -651,13 +653,8 @@
       }
     }
   </style>
-
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-  <script src="https://documentcloud.adobe.com/view-sdk/main.js"></script>
-  <script defer src="../../assets/js/vendor/fontawesome/fontawesome.all.min.js"></script>
-  <script src="../../assets/js/vendor/bulma/bulma-carousel.min.js"></script>
-  <script src="../../assets/js/vendor/bulma/bulma-slider.min.js"></script>
-  <script src="../../assets/js/project-page.js"></script>
+  <script defer src="../../assets/js/figure-animations.js"></script>
+  <!-- Icons: Font Awesome Free 5.15.1, CC BY 4.0; https://fontawesome.com/license/free -->
 </head>
 <body>
   <nav class="project-nav" aria-label="Project page navigation">
@@ -706,7 +703,7 @@
               <span class="link-block">
                 <a href="https://github.com/Xihaier/DINR" target="_blank" rel="noopener" class="external-link button is-normal is-rounded is-dark">
                   <span class="icon">
-                    <i class="fab fa-github"></i>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 496 512" fill="currentColor" aria-hidden="true" focusable="false" style="vertical-align: -.125em"><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></svg>
                   </span>
                   <span>Code</span>
                 </a>
@@ -715,7 +712,7 @@
               <span class="link-block">
                 <a href="https://arxiv.org/abs/2511.21787" target="_blank" rel="noopener" class="external-link button is-normal is-rounded is-dark">
                   <span class="icon">
-                    <i class="ai ai-arxiv"></i>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6M9 16h6"/></svg>
                   </span>
                   <span>arXiv</span>
                 </a>
@@ -761,7 +758,7 @@
         </div>
         <div class="column">
           <figure class="figure-slot">
-            <img src="imgs/dinr_overview.png" alt="DINR network design comparing a static latent mapping with dynamic latent evolution and shared vector-field updates" loading="lazy">
+            <img src="imgs/dinr_overview.webp" alt="DINR network design comparing a static latent mapping with dynamic latent evolution and shared vector-field updates" loading="lazy" width="2066" height="734" decoding="async">
             <figcaption>DINR replaces a static latent stack with a shared vector field that evolves features before decoding the output signal.</figcaption>
           </figure>
         </div>
@@ -854,7 +851,7 @@
             <span class="metric-chip">PSNR &uarr; / SSIM &uarr;</span>
           </div>
           <figure class="figure-slot">
-            <img src="imgs/rq1_div2k_kodak.png" alt="DIV2K and Kodak image representation results comparing INR and DINR reconstructions for FFNet, SIREN, WIRE, and FINER" loading="lazy">
+            <img src="imgs/rq1_div2k_kodak.webp" alt="DIV2K and Kodak image representation results comparing INR and DINR reconstructions for FFNet, SIREN, WIRE, and FINER" loading="lazy" width="1894" height="720" decoding="async">
             <figcaption>Across INR backbones, DINR improves reconstruction quality and reduces residual error on image representation benchmarks.</figcaption>
           </figure>
         </article>
@@ -886,7 +883,7 @@
             Visual and spectral comparisons include prediction, error map, and 2D power spectrum.
           </p>
           <figure class="figure-slot">
-            <img src="imgs/rq2_compression_spectra.png" alt="Turbulence and weather-field compression comparison showing FFNet and Dynamical FFNet predictions, prediction errors, and two-dimensional power spectra" loading="lazy">
+            <img src="imgs/rq2_compression_spectra.webp" alt="Turbulence and weather-field compression comparison showing FFNet and Dynamical FFNet predictions, prediction errors, and two-dimensional power spectra" loading="lazy" width="1944" height="598" decoding="async">
             <figcaption>The 2D power spectra show that DINR better preserves high-frequency energy than static INR baselines, helping explain its improved fidelity on turbulence and weather-field compression.</figcaption>
           </figure>
         </article>
@@ -910,11 +907,11 @@
           </div>
           <div class="figure-grid">
             <figure class="figure-slot">
-              <img src="imgs/FSC.png" alt="Fourier shell correlation curves showing Dynamical FFNet reaches the FSC 0.5 threshold at 0.587 compared with 0.425 for FFNet" loading="lazy">
+              <img src="imgs/FSC.webp" alt="Fourier shell correlation curves showing Dynamical FFNet reaches the FSC 0.5 threshold at 0.587 compared with 0.425 for FFNet" loading="lazy" width="1440" height="1140" decoding="async">
               <figcaption>FSC analysis shows a higher spatial-frequency cutoff for Dynamical FFNet.</figcaption>
             </figure>
             <figure class="figure-slot">
-              <img src="imgs/rq3_cloud.png" alt="Sparse cloud reconstruction comparing ground truth, FFNet, Dynamical FFNet, SIREN, and Dynamical SIREN volumes" loading="lazy">
+              <img src="imgs/rq3_cloud.webp" alt="Sparse cloud reconstruction comparing ground truth, FFNet, Dynamical FFNet, SIREN, and Dynamical SIREN volumes" loading="lazy" width="1289" height="626" decoding="async">
               <figcaption>Dynamical variants better preserve localized cloud structures than their static counterparts.</figcaption>
             </figure>
           </div>
@@ -930,27 +927,27 @@
           </div>
           <div class="result-figure-grid rq4-figure-grid">
             <figure class="figure-slot">
-              <img src="imgs/optimization.png" alt="Training error curves showing Dynamical FFNet converges faster and lower than FFNet on turbulence, Kodak, and DIV2K" loading="lazy">
+              <img src="imgs/optimization.webp" alt="Training error curves showing Dynamical FFNet converges faster and lower than FFNet on turbulence, Kodak, and DIV2K" loading="lazy" width="1436" height="1136" decoding="async">
               <figcaption>Dynamical FFNet reaches lower error more quickly across turbulence, Kodak, and DIV2K training runs.</figcaption>
             </figure>
             <figure class="figure-slot">
-              <img src="imgs/ffnet_condition_number.png" alt="FFNet NTK condition number comparison showing DINR maintains a much lower condition number over training" loading="lazy">
+              <img src="imgs/ffnet_condition_number.webp" alt="FFNet NTK condition number comparison showing DINR maintains a much lower condition number over training" loading="lazy" width="1775" height="1650" decoding="async">
               <figcaption>FFNet condition number remains far lower with latent dynamics.</figcaption>
             </figure>
             <figure class="figure-slot">
-              <img src="imgs/siren_condition_number.png" alt="SIREN NTK condition number comparison showing lower conditioning for the dynamical variant" loading="lazy">
+              <img src="imgs/siren_condition_number.webp" alt="SIREN NTK condition number comparison showing lower conditioning for the dynamical variant" loading="lazy" width="1775" height="1650" decoding="async">
               <figcaption>SIREN also benefits from better NTK conditioning under DINR.</figcaption>
             </figure>
             <figure class="figure-slot">
-              <img src="imgs/ffnet_effective_rank.png" alt="FFNet effective rank comparison showing Dynamical FFNet maintains a much higher effective NTK rank" loading="lazy">
+              <img src="imgs/ffnet_effective_rank.webp" alt="FFNet effective rank comparison showing Dynamical FFNet maintains a much higher effective NTK rank" loading="lazy" width="1775" height="1650" decoding="async">
               <figcaption>Dynamical FFNet keeps many more effective NTK directions active.</figcaption>
             </figure>
             <figure class="figure-slot">
-              <img src="imgs/siren_effective_rank.png" alt="SIREN effective rank comparison showing the dynamical variant has a higher effective rank" loading="lazy">
+              <img src="imgs/siren_effective_rank.webp" alt="SIREN effective rank comparison showing the dynamical variant has a higher effective rank" loading="lazy" width="1775" height="1650" decoding="async">
               <figcaption>Dynamical SIREN similarly preserves a higher effective rank.</figcaption>
             </figure>
             <figure class="figure-slot">
-              <img src="imgs/ffnet_eigenvalues_lognormal_epoch_100.png" alt="Representative FFNet NTK eigenvalue distribution showing a broader eigenspectrum for Dynamical FFNet" loading="lazy">
+              <img src="imgs/ffnet_eigenvalues_lognormal_epoch_100.webp" alt="Representative FFNet NTK eigenvalue distribution showing a broader eigenspectrum for Dynamical FFNet" loading="lazy" width="1775" height="1650" decoding="async">
               <figcaption>A representative final-epoch eigenspectrum shows broader active eigenvalue support for the dynamical model.</figcaption>
             </figure>
           </div>
@@ -966,11 +963,11 @@
           </div>
           <div class="result-figure-grid">
             <figure class="figure-slot">
-              <img src="imgs/rq5_noisy_data.png" alt="Noise ablation box plots comparing static, dynamical without KE, and dynamical with KE regularization for FFNet and SIREN" loading="lazy">
+              <img src="imgs/rq5_noisy_data.webp" alt="Noise ablation box plots comparing static, dynamical without KE, and dynamical with KE regularization for FFNet and SIREN" loading="lazy" width="526" height="241" decoding="async">
               <figcaption>KE regularization improves robustness as the input noise level increases.</figcaption>
             </figure>
             <figure class="figure-slot">
-              <img src="imgs/rq5_scarce_data.png" alt="Scarce data ablation box plots comparing static, dynamical without KE, and dynamical with KE regularization for FFNet and SIREN" loading="lazy">
+              <img src="imgs/rq5_scarce_data.webp" alt="Scarce data ablation box plots comparing static, dynamical without KE, and dynamical with KE regularization for FFNet and SIREN" loading="lazy" width="526" height="241" decoding="async">
               <figcaption>With less training data, KE-regularized DINR lowers relative error for both FFNet and SIREN.</figcaption>
             </figure>
           </div>
@@ -983,7 +980,7 @@
             More ODE integration steps generally improve performance; overly strong KE regularization can over-constrain the dynamics.
           </p>
           <figure class="figure-slot sensitivity-figure">
-            <img src="imgs/sensitivity_Dynamical_FFNet.png" alt="Sensitivity heatmap showing loss across ODE integration steps and kinetic energy regularization strengths for Dynamical FFNet" loading="lazy">
+            <img src="imgs/sensitivity_Dynamical_FFNet.webp" alt="Sensitivity heatmap showing loss across ODE integration steps and kinetic energy regularization strengths for Dynamical FFNet" loading="lazy" width="2257" height="1142" decoding="async">
             <figcaption>Performance improves with more integration steps, while very strong kinetic-energy regularization can over-constrain the latent dynamics.</figcaption>
           </figure>
         </article>
@@ -1002,22 +999,22 @@
       <div class="gif-grid">
         <figure class="gif-card">
           <h3>FFNet</h3>
-          <img src="imgs/FFNet.gif" alt="Animated FFNet reconstruction comparison" loading="lazy">
+          <video class="figure-animation" width="800" height="488" muted loop playsinline preload="none" poster="imgs/FFNet-poster.webp" aria-label="Animated FFNet reconstruction comparison"><source data-src="imgs/FFNet.mp4" type="video/mp4"></video>
           <figcaption>Static FFNet provides a compact coordinate mapping but can smooth fine detail.</figcaption>
         </figure>
         <figure class="gif-card">
           <h3>Dynamical FFNet</h3>
-          <img src="imgs/OCFFNet.gif" alt="Animated Dynamical FFNet reconstruction comparison" loading="lazy">
+          <video class="figure-animation" width="800" height="488" muted loop playsinline preload="none" poster="imgs/OCFFNet-poster.webp" aria-label="Animated Dynamical FFNet reconstruction comparison"><source data-src="imgs/OCFFNet.mp4" type="video/mp4"></video>
           <figcaption>DINR adds latent evolution, improving detail recovery without changing the viewing task.</figcaption>
         </figure>
         <figure class="gif-card">
           <h3>SIREN</h3>
-          <img src="imgs/SIREN.gif" alt="Animated SIREN reconstruction comparison" loading="lazy">
+          <video class="figure-animation" width="800" height="488" muted loop playsinline preload="none" poster="imgs/SIREN-poster.webp" aria-label="Animated SIREN reconstruction comparison"><source data-src="imgs/SIREN.mp4" type="video/mp4"></video>
           <figcaption>Static periodic activations capture structure, but optimization can remain uneven.</figcaption>
         </figure>
         <figure class="gif-card">
           <h3>Dynamical SIREN</h3>
-          <img src="imgs/OCSIREN.gif" alt="Animated Dynamical SIREN reconstruction comparison" loading="lazy">
+          <video class="figure-animation" width="800" height="488" muted loop playsinline preload="none" poster="imgs/OCSIREN-poster.webp" aria-label="Animated Dynamical SIREN reconstruction comparison"><source data-src="imgs/OCSIREN.mp4" type="video/mp4"></video>
           <figcaption>The dynamical variant encourages richer feature evolution and stronger fidelity.</figcaption>
         </figure>
       </div>

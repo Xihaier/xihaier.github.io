@@ -45,7 +45,7 @@
       if (imageURL) {
         const image = document.createElement("img");
         image.className = "showcase-thumbnail";
-        image.src = imageURL;
+        image.dataset.src = imageURL;
         image.alt = ""; // The neighboring heading identifies this thumbnail.
         image.width = 180;
         image.height = 120;
@@ -97,6 +97,15 @@
       timer = window.setTimeout(() => showSlide(current + 1, true), interval);
     }
 
+    function loadThumbnail(index) {
+      const image = slides[index].querySelector("img[data-src]");
+      if (!image) return;
+      image.loading = "eager";
+      image.decoding = "async";
+      image.src = image.dataset.src;
+      image.removeAttribute("data-src");
+    }
+
     function showSlide(index, automatic = false) {
       current = (index + slides.length) % slides.length;
       slides.forEach((slide, slideIndex) => {
@@ -117,8 +126,8 @@
         });
       }
       // Warm only the next thumbnail, keeping initial loading small.
-      const nextImage = slides[(current + 1) % slides.length].querySelector("img");
-      if (nextImage) nextImage.loading = "eager";
+      loadThumbnail(current);
+      loadThumbnail((current + 1) % slides.length);
       schedule();
     }
 
@@ -151,8 +160,8 @@
       schedule();
     });
     // Warm the next thumbnail before starting rotation on page load.
-    const nextImage = slides[1].querySelector("img");
-    if (nextImage) nextImage.loading = "eager";
+    loadThumbnail(0);
+    loadThumbnail(1);
     showcase.dataset.carouselReady = "true";
     schedule();
   } catch (_) {

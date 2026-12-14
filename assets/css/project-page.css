@@ -133,5 +133,5 @@ body {
   font-size: smaller;
 }
 
-
-
+/* Responsive replacement for animated GIF figures. */
+.figure-animation { display: block; width: 100%; height: auto; }

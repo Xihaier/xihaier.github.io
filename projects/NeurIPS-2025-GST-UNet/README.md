@@ -41,11 +41,11 @@ All scientific figures needed for this version have been extracted from the fina
 
 | Asset | Source | Page placement |
 | --- | --- | --- |
-| `imgs/architecture.png` | Figure 2, paper page 6 | Header overview |
-| `imgs/causal-feedback.png` | Figure 1, paper page 3 | Problem formulation |
-| `imgs/wildfire-results.png` | Figure 3, paper page 10 | Camp Fire application |
-| `imgs/synthetic-data.png` | Figure 4, paper page 19 | Expandable simulation details |
-| `imgs/social-preview.png` | Title plus Figure 2 | Social-sharing metadata |
+| `imgs/architecture.webp` | Figure 2, paper page 6 | Header overview |
+| `imgs/causal-feedback.webp` | Figure 1, paper page 3 | Problem formulation |
+| `imgs/wildfire-results.webp` | Figure 3, paper page 10 | Camp Fire application |
+| `imgs/synthetic-data.webp` | Figure 4, paper page 19 | Expandable simulation details |
+| `imgs/social-preview.webp` | Title plus Figure 2 | Social-sharing metadata |
 
 No extra figures or numerical results are required to finish the page. Optional enhancements:
 
