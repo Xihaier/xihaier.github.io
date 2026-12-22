@@ -11,6 +11,7 @@ Live site: <https://xihaier.github.io>
 - Shared responsive CSS for the homepage and publications page
 - Bulma for project pages
 - Locally bundled Bulma CSS; no external font, icon, or JavaScript dependencies
+- Self-hosted Inter variable font for the homepage and publications page (`assets/fonts/inter/`), preloaded with `font-display: swap`
 
 ## Project Structure
 
@@ -75,7 +76,7 @@ http://localhost:8000
 - Off-screen images use native lazy loading and asynchronous decoding. The profile and existing project hero figures keep their high fetch priority.
 - Icons are inline SVGs from Font Awesome Free 5.15.1 ([CC BY 4.0](https://fontawesome.com/license/free)); the full icon runtime and unused Adobe, jQuery, Bootstrap, Bulma carousel/slider libraries and font files have been removed. All remaining script files use `defer`.
 
-Measured local resource body bytes before scrolling, with a fresh Chrome context at 1440 × 1000 and a 1.8-second observation window:
+Measurements recorded before adding Inter: local resource body bytes before scrolling, with a fresh Chrome context at 1440 × 1000 and a 1.8-second observation window:
 
 | Page | Before | After | Reduction |
 | --- | ---: | ---: | ---: |
