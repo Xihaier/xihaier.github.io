@@ -200,6 +200,14 @@ p {
   letter-spacing: -.02em;
 }
 
+.vision h2 {
+  font: inherit;
+}
+
+.vision > * + * {
+  margin-top: 1em;
+}
+
 .research-themes {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
