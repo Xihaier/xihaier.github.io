@@ -68,11 +68,12 @@ p {
   min-height: 68px;
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: flex-end;
   gap: 24px;
 }
 
 .site-name {
+  margin-right: auto;
   color: var(--site-ink);
   font-size: 17px;
   font-weight: 650;
