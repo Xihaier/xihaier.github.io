@@ -222,14 +222,18 @@ p {
 }
 
 .research-theme {
-  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  padding: 24px 20px;
   border: 1px solid var(--site-line);
   border-radius: 7px;
-  background: var(--site-soft);
+  background: #fff;
+  text-align: center;
 }
 
 .research-theme h3 {
-  margin-bottom: 10px;
   color: var(--site-link);
   font-size: 13px;
   font-weight: 650;
@@ -238,8 +242,11 @@ p {
   text-transform: uppercase;
 }
 
-.research-theme p {
-  font: inherit;
+.research-theme img {
+  display: block;
+  width: 144px;
+  max-width: 100%;
+  height: auto;
 }
 
 .site-footer {
