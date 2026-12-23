@@ -204,6 +204,7 @@ p {
   border-radius: 0 6px 6px 0;
   background: var(--site-soft);
   font: inherit;
+  font-size: 17px;
 }
 
 .vision h2 {
@@ -242,6 +243,7 @@ p {
   border-radius: 7px;
   background: #fff;
   color: inherit;
+  font-size: 17px;
   text-align: center;
   text-decoration: none;
   transition: border-color 150ms ease, background-color 150ms ease;
@@ -256,7 +258,7 @@ p {
 
 .research-theme h3 {
   color: var(--site-link);
-  font-size: 13px;
+  font-size: inherit;
   font-weight: 650;
   line-height: 1.6;
   letter-spacing: .065em;
@@ -268,6 +270,7 @@ p {
   width: 144px;
   max-width: 100%;
   height: auto;
+  margin-inline: auto;
 }
 
 .site-footer {
