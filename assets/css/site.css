@@ -304,7 +304,8 @@ p {
 }
 
 
-.research-acknowledgments {
+.research-acknowledgments,
+.research-topics {
   max-width: 800px;
 }
 
@@ -330,11 +331,13 @@ p {
   font-weight: 550;
 }
 
+.research-topics,
 .research-projects {
   margin: 16px 0 0;
   padding-left: 20px;
 }
 
+.research-topics li + li,
 .research-projects li + li {
   margin-top: 8px;
 }
