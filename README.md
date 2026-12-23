@@ -11,13 +11,14 @@ Live site: <https://xihaier.github.io>
 - Shared responsive CSS for the homepage and publications page
 - Bulma for project pages
 - Locally bundled Bulma CSS; no external font, icon, or JavaScript dependencies
-- Self-hosted Inter variable font for the homepage and publications page (`assets/fonts/inter/`), preloaded with `font-display: swap`
+- Self-hosted Inter variable font for the homepage, Research, and Publications pages (`assets/fonts/inter/`), preloaded with `font-display: swap`
 
 ## Project Structure
 
 ```text
 .
 ├── index.html              # Profile, research themes, and contact icons
+├── research.html           # Detailed research directions and project links
 ├── publications.html       # Complete publication list and filter tabs
 ├── _config.yml             # GitHub Pages / Jekyll config
 ├── assets/
@@ -60,7 +61,8 @@ http://localhost:8000
 
 ## Updating Content
 
-- Edit `index.html` for profile, research themes, and contact icons.
+- Edit `index.html` for profile, research direction cards, and contact icons.
+- Edit `research.html` for detailed research directions. Homepage cards link to its `scalable-learning`, `reliable-intelligence`, and `scientific-modeling` anchors.
 - Edit `publications.html` for publication entries. Each entry carries `data-venue` and `data-publication-kind` metadata.
 - `assets/css/site.css` and `assets/js/site.js` provide shared styling and mobile navigation.
 - `assets/css/publications.css` and `assets/js/publications.js` provide the folder tabs and filtering: Selected includes ICML/NeurIPS/ICLR main-conference papers, Preprints is empty, and All shows every entry.
