@@ -304,11 +304,8 @@ p {
 }
 
 
-.research-index {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px 24px;
-  margin-top: 24px;
+.research-acknowledgments {
+  max-width: 800px;
 }
 
 .research-detail {
