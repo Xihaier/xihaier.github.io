@@ -45,4 +45,19 @@
     refresh();
   });
   videos.forEach(video => { video.controls = reducedMotion.matches; });
+  document.querySelectorAll(".application-gallery video").forEach(video => {
+    const showControls = () => { video.controls = true; };
+    const hideControls = () => {
+      if (!reducedMotion.matches && !video.paused && !video.matches(":focus-within")) {
+        video.controls = false;
+      }
+    };
+    video.addEventListener("pointerenter", showControls);
+    video.addEventListener("pointerdown", showControls);
+    video.addEventListener("focusin", showControls);
+    video.addEventListener("pointerleave", event => {
+      if (event.pointerType !== "touch") hideControls();
+    });
+    video.addEventListener("focusout", hideControls);
+  });
 })();

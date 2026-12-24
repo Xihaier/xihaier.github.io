@@ -63,6 +63,7 @@ http://localhost:8000
 
 - Edit `index.html` for profile, research direction cards, and contact icons.
 - Edit `research.html` for acknowledgments and research interests. Homepage cards link directly to its `scalable-learning`, `reliable-intelligence`, and `scientific-modeling` bullet anchors.
+- The Research page’s scientific application gallery uses GIFs 1, 3, and 5 as optimized MP4 loops with WebP posters in `assets/media/scientific-applications/`. Blank outer margins are trimmed without cutting into the content. Playback starts near the viewport and respects reduced motion; native controls appear on hover, touch, or keyboard focus, and caption links provide full-size viewing. The gallery stays in one row, with horizontal scrolling on narrow screens.
 - Edit `publications.html` for publication entries. Each entry carries `data-venue` and `data-publication-kind` metadata.
 - `assets/css/site.css` and `assets/js/site.js` provide shared styling and mobile navigation.
 - `assets/css/publications.css` and `assets/js/publications.js` provide the folder tabs and filtering: Selected includes ICML/NeurIPS/ICLR main-conference papers, Preprints is empty, and All shows every entry.

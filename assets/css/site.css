@@ -335,6 +335,50 @@ p {
   background: var(--site-soft);
 }
 
+
+.application-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.application-figure {
+  min-width: 0;
+  margin: 0;
+  scroll-snap-align: start;
+}
+
+.application-figure video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: contain;
+  border: 1px solid var(--site-line);
+  border-radius: 6px;
+  background: #fff;
+}
+
+
+.application-figure video:focus-within {
+  outline: 2px solid var(--site-link);
+  outline-offset: 3px;
+}
+
+.application-figure figcaption {
+  margin-top: 10px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.application-figure figcaption a {
+  color: var(--site-muted);
+}
+
+.application-figure figcaption a:hover {
+  color: var(--site-link);
+}
+
 .skip-link {
   position: fixed;
   top: -100px;
@@ -373,6 +417,15 @@ p {
 }
 
 @media (max-width: 640px) {
+  .application-gallery {
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(220px, 70%);
+    overflow-x: auto;
+    padding-bottom: 8px;
+    scroll-snap-type: x proximity;
+  }
+
   .site-container {
     width: calc(100% - 40px);
   }
