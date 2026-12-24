@@ -47,14 +47,14 @@ All figures required for this version have been extracted. `asset-sources.json` 
 
 | Asset in `imgs/` | Paper source | Use | Status |
 | --- | --- | --- | --- |
-| `overview.png` | Figure 1, page 2 | Two-stage pretraining and adaptation teaser | Included |
-| `pretraining.png` | Figure 2, page 4 | Serialization and Mamba pretraining | Included |
-| `adapters.png` | Figure 3, page 5 | Frozen backbone and downstream heads | Included |
-| `scaling.png` | Figure 4, page 7 | Model, data, and compute scaling | Included |
-| `data-efficiency.png` | Figure 5, page 9 | Downstream scaling and labeled-data efficiency | Included |
-| `track-comparison.png` | First two rows of Figure 12, page 30 | Full-event and close-track qualitative examples | Included, expandable section |
-| `representation-alignment.png` | Figure 14, page 31 | Frozen features versus post-linear-map features | Included |
-| `social-preview.png` | Title and Figure 3 | 1200 x 630 sharing preview | Included |
+| `overview.webp` | Figure 1, page 2 | Two-stage pretraining and adaptation teaser | Included |
+| `pretraining.webp` | Figure 2, page 4 | Serialization and Mamba pretraining | Included |
+| `adapters.webp` | Figure 3, page 5 | Frozen backbone and downstream heads | Included |
+| `scaling.webp` | Figure 4, page 7 | Model, data, and compute scaling | Included |
+| `data-efficiency.webp` | Figure 5, page 9 | Downstream scaling and labeled-data efficiency | Included |
+| `track-comparison.webp` | First two rows of Figure 12, page 30 | Full-event and close-track qualitative examples | Included, expandable section |
+| `representation-alignment.webp` | Figure 14, page 31 | Frozen features versus post-linear-map features | Included |
+| `social-preview.webp` | Title and Figure 3 | 1200 x 630 sharing preview | Included |
 
 ### Optional improvements
 

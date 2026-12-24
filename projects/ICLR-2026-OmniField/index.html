@@ -22,7 +22,7 @@
   <link rel="stylesheet" href="../../assets/css/vendor/bulma/bulma.min.css">
   <link rel="stylesheet" href="../../assets/css/project-page.css">
   <link rel="stylesheet" href="style.css">
-  <script defer src="page.js"></script>
+  <script defer src="../../assets/js/copy-citation.js"></script>
   <!-- Icons: Font Awesome Free 5.15.1, CC BY 4.0; https://fontawesome.com/license/free -->
 </head>
 <body>
@@ -76,7 +76,7 @@
   <details class="supporting-details"><summary>Explore the component ablations</summary><div class="supporting-content"><div class="table-scroll " role="region" tabindex="0" aria-label="Component ablations · selected rows from paper Table 3"><table class="results-table"><caption>Component ablations · selected rows from paper Table 3</caption><thead><tr><th scope="col">Setting</th><th scope="col">CIFAR-10 MSE ↓</th><th scope="col">T [K] ↓</th><th scope="col">H [10⁻³ kg kg⁻¹] ↓</th><th scope="col">W [m/s] ↓</th></tr></thead><tbody><tr class="ours"><th scope="row">Full model</th><td>0.0007</td><td>1.07</td><td>0.66</td><td>4.86</td></tr><tr><th scope="row">Without Gaussian Fourier features</th><td>0.0097</td><td>2.61</td><td>1.74</td><td>5.35</td></tr><tr><th scope="row">Without sinusoidal initialization</th><td>0.0011</td><td>1.08</td><td>0.71</td><td>4.87</td></tr><tr><th scope="row">Without ICMR</th><td>0.0053</td><td>1.56</td><td>0.82</td><td>4.91</td></tr></tbody></table></div><p class="table-note">Selected rows from Table 3, page 8. Each ablation removes one component from the full model. CIFAR-10 measures spatial reconstruction MSE; the climate columns measure forecasting RMSE in physical units.</p></div></details>
 </div></section>
 <section class="section section-block" id="scope"><div class="container is-max-desktop"><div class="scope-panel"><span class="eyebrow">Scope and limitations</span><h2>Continuous point predictions with practical limits.</h2><ul><li>Compute and memory grow with sensor-token counts and latent capacity.</li><li>The current decoder returns point estimates, without calibrated predictive uncertainty.</li><li>Performance under seasonal shifts, sensor relocation, and changing coverage is not fully quantified.</li><li>Longer forecasting horizons beyond those studied may require additional temporal structure. Missing-modality support operates within the trained modality catalog.</li></ul></div></div></section>
-<section class="section section-block section-soft" id="BibTeX"><div class="container is-max-desktop content"><div class="bibtex-header"><h2 class="title is-3">BibTeX</h2><button class="button is-small copy-button" id="copy-citation" type="button">Copy BibTeX</button></div><pre class="bibtex-box"><code id="bibtex-code">@inproceedings{valencia2026omnifield,
+<section class="section section-block section-soft" id="BibTeX"><div class="container is-max-desktop content"><div class="bibtex-header"><h2 class="title is-3">BibTeX</h2><button class="button is-small copy-button" id="copy-citation" type="button" data-copy-target="bibtex-code">Copy BibTeX</button></div><pre class="bibtex-box"><code id="bibtex-code">@inproceedings{valencia2026omnifield,
   title={OmniField: Conditioned Neural Fields for Robust Multimodal Spatiotemporal Learning},
   author={Valencia, Kevin and Balasooriya, Thilina and Luo, Xihaier and Yoo, Shinjae and Park, David Keetae},
   booktitle={International Conference on Learning Representations},

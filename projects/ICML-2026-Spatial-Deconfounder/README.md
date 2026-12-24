@@ -10,7 +10,7 @@ From the website repository root:
 python3 -m http.server 8000
 ```
 
-Open <http://localhost:8000/projects/ICML-2026-Spatial-Deconfounder/>. No build step or package installation is needed. `index.html` uses the site's shared Bulma, Font Awesome, and project-page CSS; `style.css` follows the existing DINR page's palette, navigation, typography, panels, and mobile breakpoints. `page.js` handles citation copying and offers text selection when the clipboard is unavailable.
+Open <http://localhost:8000/projects/ICML-2026-Spatial-Deconfounder/>. No build step or package installation is needed. `index.html` uses the site's shared Bulma and project-page CSS with inline SVG icons; `style.css` follows the existing DINR page's palette, navigation, typography, panels, and mobile breakpoints. `../../assets/js/copy-citation.js` handles citation copying and offers text selection when the clipboard is unavailable.
 
 ## Included content
 
@@ -29,15 +29,15 @@ All required images have already been extracted from the supplied PDF. There are
 
 | File in `imgs/` | Paper source | Use | Status |
 | --- | --- | --- | --- |
-| `architecture.png` | Figure 3, page 4 | Main teaser: C-VAE, substitute confounder, outcome module, effect estimation | Included |
-| `problem.png` | Figure 1, page 1 | Spatial grid and causal graph | Included |
-| `spatial-fields.png` | Figure 2, page 3 | Humidity, PM2.5, and mortality maps | Included |
-| `latent-recovery.png` | Figure 4, page 25 | True humidity versus latent PC1 and PC2 | Included |
-| `sensitivity-spatial-direct.png` | Figure 5, page 30 | C-VAE-SPATIAL+ direct-effect sensitivity | Included, expandable section |
-| `sensitivity-spatial-spillover.png` | Figure 6, page 30 | C-VAE-SPATIAL+ spillover sensitivity | Included, expandable section |
-| `sensitivity-unet-direct.png` | Figure 7, page 30 | C-VAE-UNET direct-effect sensitivity | Included, expandable section |
-| `sensitivity-unet-spillover.png` | Figure 8, page 30 | C-VAE-UNET spillover sensitivity | Included, expandable section |
-| `social-preview.png` | Title and Figure 3 | Open Graph / Twitter banner | Included, 1200 x 630 |
+| `architecture.webp` | Figure 3, page 4 | Main teaser: C-VAE, substitute confounder, outcome module, effect estimation | Included |
+| `problem.webp` | Figure 1, page 1 | Spatial grid and causal graph | Included |
+| `spatial-fields.webp` | Figure 2, page 3 | Humidity, PM2.5, and mortality maps | Included |
+| `latent-recovery.webp` | Figure 4, page 25 | True humidity versus latent PC1 and PC2 | Included |
+| `sensitivity-spatial-direct.webp` | Figure 5, page 30 | C-VAE-SPATIAL+ direct-effect sensitivity | Included, expandable section |
+| `sensitivity-spatial-spillover.webp` | Figure 6, page 30 | C-VAE-SPATIAL+ spillover sensitivity | Included, expandable section |
+| `sensitivity-unet-direct.webp` | Figure 7, page 30 | C-VAE-UNET direct-effect sensitivity | Included, expandable section |
+| `sensitivity-unet-spillover.webp` | Figure 8, page 30 | C-VAE-UNET spillover sensitivity | Included, expandable section |
+| `social-preview.webp` | Title and Figure 3 | Open Graph / Twitter banner | Included, 1200 x 630 |
 
 `asset-sources.json` records each extracted image's page, crop in PDF points, and pixel dimensions. Figures are rendered at four pixels per PDF point (288 dpi), preserving the original maps and color bars. Figure 2 excludes the embedded subcaption row; its left-to-right panel descriptions are integrated into the HTML caption. Other figures retain their panel labels.
 
@@ -49,7 +49,7 @@ All required images have already been extracted from the supplied PDF. There are
 4. **Machine-readable Tables 1 and 2** (CSV with environment, masked confounder, data radius, model radius, method, DIR/SPILL means and interval bounds): useful for extending the selected comparisons without manual transcription. The current HTML tables are already complete for their stated selections.
 5. **Canonical proceedings citation/DOI and any author homepage links** you prefer. The current citation uses only bibliographic information printed in the supplied manuscript, and the current Code/arXiv links are the ones embedded in that PDF.
 
-No new figure, animation, logo, or result asset is required to preview or publish this version. Replacing an existing PNG at the same path updates the displayed figure; update its `width` and `height` attributes and `asset-sources.json` if the dimensions or provenance change.
+No new figure, animation, logo, or result asset is required to preview or publish this version. Replacing an existing WebP at the same path updates the displayed figure; update its `width` and `height` attributes and `asset-sources.json` if the dimensions or provenance change.
 
 ## Publication
 

@@ -303,7 +303,6 @@ p {
   letter-spacing: -.04em;
 }
 
-
 .research-section {
   max-width: 800px;
 }
@@ -335,7 +334,6 @@ p {
   background: var(--site-soft);
 }
 
-
 .application-gallery {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -358,7 +356,6 @@ p {
   border-radius: 6px;
   background: #fff;
 }
-
 
 .application-figure video:focus-within {
   outline: 2px solid var(--site-link);
@@ -484,7 +481,6 @@ p {
   .profile-subtitle {
     font-size: 14px;
   }
-
 
   .research {
     margin-top: 32px;

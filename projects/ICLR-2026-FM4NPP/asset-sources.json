@@ -1,6 +1,6 @@
 [
   {
-    "file": "imgs/overview.png",
+    "file": "imgs/overview.webp",
     "source": "Supplied FM4NPP paper (identical to official ICLR proceedings PDF)",
     "label": "Figure 1",
     "page": 2,
@@ -15,7 +15,7 @@
     "height": 1088
   },
   {
-    "file": "imgs/pretraining.png",
+    "file": "imgs/pretraining.webp",
     "source": "Supplied FM4NPP paper (identical to official ICLR proceedings PDF)",
     "label": "Figure 2",
     "page": 4,
@@ -30,7 +30,7 @@
     "height": 575
   },
   {
-    "file": "imgs/adapters.png",
+    "file": "imgs/adapters.webp",
     "source": "Supplied FM4NPP paper (identical to official ICLR proceedings PDF)",
     "label": "Figure 3",
     "page": 5,
@@ -45,7 +45,7 @@
     "height": 580
   },
   {
-    "file": "imgs/scaling.png",
+    "file": "imgs/scaling.webp",
     "source": "Supplied FM4NPP paper (identical to official ICLR proceedings PDF)",
     "label": "Figure 4",
     "page": 7,
@@ -60,7 +60,7 @@
     "height": 535
   },
   {
-    "file": "imgs/data-efficiency.png",
+    "file": "imgs/data-efficiency.webp",
     "source": "Supplied FM4NPP paper (identical to official ICLR proceedings PDF)",
     "label": "Figure 5",
     "page": 9,
@@ -75,7 +75,7 @@
     "height": 710
   },
   {
-    "file": "imgs/track-comparison.png",
+    "file": "imgs/track-comparison.webp",
     "source": "Supplied FM4NPP paper (identical to official ICLR proceedings PDF)",
     "label": "Figure 12, first two rows",
     "page": 30,
@@ -90,7 +90,7 @@
     "height": 848
   },
   {
-    "file": "imgs/representation-alignment.png",
+    "file": "imgs/representation-alignment.webp",
     "source": "Supplied FM4NPP paper (identical to official ICLR proceedings PDF)",
     "label": "Figure 14",
     "page": 31,

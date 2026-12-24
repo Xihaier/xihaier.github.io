@@ -1,6 +1,6 @@
 [
   {
-    "file": "imgs/pipeline.png",
+    "file": "imgs/pipeline.webp",
     "source": "STACI paper; byte-identical to official NeurIPS proceedings PDF",
     "label": "Figure 1",
     "page": 4,
@@ -15,7 +15,7 @@
     "height": 525
   },
   {
-    "file": "imgs/aod-comparison.png",
+    "file": "imgs/aod-comparison.webp",
     "source": "STACI paper; byte-identical to official NeurIPS proceedings PDF",
     "label": "Figure 2",
     "page": 9,
@@ -30,7 +30,7 @@
     "height": 680
   },
   {
-    "file": "imgs/ablations.png",
+    "file": "imgs/ablations.webp",
     "source": "STACI paper; byte-identical to official NeurIPS proceedings PDF",
     "label": "Figure 3",
     "page": 9,

@@ -1,6 +1,6 @@
 [
   {
-    "file": "imgs/sampling-comparison.png",
+    "file": "imgs/sampling-comparison.webp",
     "source": "paper",
     "label": "Figure 1",
     "page": 2,
@@ -15,7 +15,7 @@
     "height": 450
   },
   {
-    "file": "imgs/aces-overview.png",
+    "file": "imgs/aces-overview.webp",
     "source": "paper",
     "label": "Figure 2",
     "page": 4,
@@ -30,7 +30,7 @@
     "height": 680
   },
   {
-    "file": "imgs/training-efficiency.png",
+    "file": "imgs/training-efficiency.webp",
     "source": "paper",
     "label": "Figure 3",
     "page": 9,
@@ -45,7 +45,7 @@
     "height": 1005
   },
   {
-    "file": "imgs/component-ablation.png",
+    "file": "imgs/component-ablation.webp",
     "source": "paper",
     "label": "Figure 4",
     "page": 10,
@@ -60,7 +60,7 @@
     "height": 805
   },
   {
-    "file": "imgs/optimization-proxy.png",
+    "file": "imgs/optimization-proxy.webp",
     "source": "paper",
     "label": "Figure 5",
     "page": 10,
@@ -75,7 +75,7 @@
     "height": 690
   },
   {
-    "file": "imgs/bias-variance-illustration.png",
+    "file": "imgs/bias-variance-illustration.webp",
     "source": "poster",
     "label": "Central illustrative gradient sketch",
     "page": 1,

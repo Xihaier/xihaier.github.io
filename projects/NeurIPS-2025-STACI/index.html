@@ -22,7 +22,7 @@
   <link rel="stylesheet" href="../../assets/css/vendor/bulma/bulma.min.css">
   <link rel="stylesheet" href="../../assets/css/project-page.css">
   <link rel="stylesheet" href="style.css">
-  <script defer src="page.js"></script>
+  <script defer src="../../assets/js/copy-citation.js"></script>
   <!-- Icons: Font Awesome Free 5.15.1, CC BY 4.0; https://fontawesome.com/license/free -->
 </head>
 <body>
@@ -77,7 +77,7 @@
   <details class="supporting-details"><summary>Explore latent-dimension and sampling ablations</summary><div class="supporting-content"><figure class="figure-slot "><a class="figure-link" href="imgs/ablations.webp" target="_blank" rel="noopener" aria-label="Open full-size figure: Two plots show RMSE versus latent dimension and versus training sample percentage for STACI and competing methods."><img src="imgs/ablations.webp" width="1980" height="765" alt="Two plots show RMSE versus latent dimension and versus training sample percentage for STACI and competing methods." loading="lazy" decoding="async"></a><figcaption>Figure 3. RMSE across latent dimensions 32–256 and training sampling percentages 5%, 10%, and 25%. The left panel compares latent backbones; the right compares reconstruction methods.</figcaption></figure><p>The FFNP model is stable across the tested latent dimensions. Increasing the training sampling percentage generally lowers reconstruction error, and STACI has the lowest RMSE among the compared methods at each tested percentage.</p></div></details>
 </div></section>
 <section class="section section-block" id="scope"><div class="container is-max-desktop"><div class="scope-panel"><span class="eyebrow">Scope and limitations</span><h2>Local calibration depends on a useful dependence model.</h2><ul><li>SVGD becomes more expensive in time and memory as the number of particles grows; too few particles may underexplore the posterior.</li><li>Neighbor selection depends on estimated covariance ranges. Approximate local exchangeability can fail when those estimates or the assumed structure are poor.</li><li>The reported experiments evaluate interpolation of continuous fields with Gaussian observation noise. Non-Gaussian responses and point-process models are proposed extensions.</li></ul></div></div></section>
-<section class="section section-block section-soft" id="BibTeX"><div class="container is-max-desktop content"><div class="bibtex-header"><h2 class="title is-3">BibTeX</h2><button class="button is-small copy-button" id="copy-citation" type="button">Copy BibTeX</button></div><pre class="bibtex-box"><code id="bibtex-code">@inproceedings{feng2025staci,
+<section class="section section-block section-soft" id="BibTeX"><div class="container is-max-desktop content"><div class="bibtex-header"><h2 class="title is-3">BibTeX</h2><button class="button is-small copy-button" id="copy-citation" type="button" data-copy-target="bibtex-code">Copy BibTeX</button></div><pre class="bibtex-box"><code id="bibtex-code">@inproceedings{feng2025staci,
   title={STACI: Spatio-Temporal Aleatoric Conformal Inference},
   author={Feng, Brandon R. and Park, David Keetae and Luo, Xihaier and Urdangarin, Arantxa and Yoo, Shinjae and Reich, Brian J.},
   booktitle={Advances in Neural Information Processing Systems},

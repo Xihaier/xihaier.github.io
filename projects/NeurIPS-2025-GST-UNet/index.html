@@ -22,7 +22,7 @@
   <link rel="stylesheet" href="../../assets/css/vendor/bulma/bulma.min.css">
   <link rel="stylesheet" href="../../assets/css/project-page.css">
   <link rel="stylesheet" href="style.css">
-  <script defer src="page.js"></script>
+  <script defer src="../../assets/js/copy-citation.js"></script>
   <!-- Icons: Font Awesome Free 5.15.1, CC BY 4.0; https://fontawesome.com/license/free -->
 </head>
 <body>
@@ -82,7 +82,7 @@
   <div class="implementation-note"><strong>An observational causal estimate.</strong> The low-exposure path is the paper's operational counterfactual for avoiding Camp Fire smoke. The estimated excess and interval depend on the measured covariates, treatment support, and identification assumptions; the application has no observed counterfactual ground truth.</div>
 </div></section>
 <section class="section section-block" id="scope"><div class="container is-max-desktop"><div class="scope-panel"><span class="eyebrow">Scope and limitations</span><h2>Flexible estimation under explicit assumptions.</h2><p>GST-UNet adjusts for measured time-varying confounders. Its causal interpretation requires no unobserved confounding and adequate treatment support. The shared representation assumption may fail under major regime shifts, and the current architecture targets a regular spatial grid. Irregular spatial structures and robustness to assumption violations remain areas for future work.</p></div></div></section>
-<section class="section section-block section-soft" id="BibTeX"><div class="container is-max-desktop content"><div class="bibtex-header"><h2 class="title is-3">BibTeX</h2><button class="button is-small copy-button" id="copy-citation" type="button">Copy BibTeX</button></div><pre class="bibtex-box"><code id="bibtex-code">@inproceedings{oprescu2025gstunet,
+<section class="section section-block section-soft" id="BibTeX"><div class="container is-max-desktop content"><div class="bibtex-header"><h2 class="title is-3">BibTeX</h2><button class="button is-small copy-button" id="copy-citation" type="button" data-copy-target="bibtex-code">Copy BibTeX</button></div><pre class="bibtex-box"><code id="bibtex-code">@inproceedings{oprescu2025gstunet,
   title={GST-UNet: A Neural Framework for Spatiotemporal Causal Inference with Time-Varying Confounding},
   author={Oprescu, Miruna and Park, David K. and Luo, Xihaier and Yoo, Shinjae and Kallus, Nathan},
   booktitle={Advances in Neural Information Processing Systems},

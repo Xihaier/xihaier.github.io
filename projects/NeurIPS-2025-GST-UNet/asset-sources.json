@@ -1,6 +1,6 @@
 [
   {
-    "file": "imgs/architecture.png",
+    "file": "imgs/architecture.webp",
     "source": "GST-UNet paper, identical to official NeurIPS 2025 proceedings PDF",
     "label": "Figure 2",
     "page": 6,
@@ -15,7 +15,7 @@
     "height": 705
   },
   {
-    "file": "imgs/causal-feedback.png",
+    "file": "imgs/causal-feedback.webp",
     "source": "GST-UNet paper, identical to official NeurIPS 2025 proceedings PDF",
     "label": "Figure 1",
     "page": 3,
@@ -30,7 +30,7 @@
     "height": 535
   },
   {
-    "file": "imgs/wildfire-results.png",
+    "file": "imgs/wildfire-results.webp",
     "source": "GST-UNet paper, identical to official NeurIPS 2025 proceedings PDF",
     "label": "Figure 3",
     "page": 10,
@@ -45,7 +45,7 @@
     "height": 625
   },
   {
-    "file": "imgs/synthetic-data.png",
+    "file": "imgs/synthetic-data.webp",
     "source": "GST-UNet paper, identical to official NeurIPS 2025 proceedings PDF",
     "label": "Figure 4",
     "page": 19,
