@@ -18,7 +18,7 @@ Live site: <https://xihaier.github.io>
 ```text
 .
 ├── index.html              # Profile, research themes, and contact icons
-├── research.html           # Detailed research directions and project links
+├── research.html           # Research acknowledgments and interests
 ├── publications.html       # Complete publication list and filter tabs
 ├── _config.yml             # GitHub Pages / Jekyll config
 ├── assets/
@@ -62,7 +62,7 @@ http://localhost:8000
 ## Updating Content
 
 - Edit `index.html` for profile, research direction cards, and contact icons.
-- Edit `research.html` for detailed research directions. Homepage cards link to its `scalable-learning`, `reliable-intelligence`, and `scientific-modeling` anchors.
+- Edit `research.html` for acknowledgments and research interests. Homepage cards link directly to its `scalable-learning`, `reliable-intelligence`, and `scientific-modeling` bullet anchors.
 - Edit `publications.html` for publication entries. Each entry carries `data-venue` and `data-publication-kind` metadata.
 - `assets/css/site.css` and `assets/js/site.js` provide shared styling and mobile navigation.
 - `assets/css/publications.css` and `assets/js/publications.js` provide the folder tabs and filtering: Selected includes ICML/NeurIPS/ICLR main-conference papers, Preprints is empty, and All shows every entry.
